@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+data/elife-67495-supp2-v2.csv
+data/predictions.csv
+data/calibration.png
+data/quartiles.png
+analysis/diagnostics/*.json
